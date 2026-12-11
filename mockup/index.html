@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trophic — Keystone Explorer</title>
+<style>
+  :root{
+    --bg:#06090e;
+    --panel:rgba(255,255,255,.035);
+    --panel-2:rgba(255,255,255,.055);
+    --line:rgba(255,255,255,.08);
+    --line-2:rgba(255,255,255,.14);
+    --text:#e8eef7;
+    --muted:#8b98a9;
+    --dim:#5a6676;
+    --producer:#34d399;
+    --herbivore:#38bdf8;
+    --predator:#fbbf24;
+    --apex:#fb7185;
+    --extinct:#3c4657;
+    --accent:#5eead4;
+    --danger:#fb7185;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    margin:0;
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    background:
+      radial-gradient(1100px 650px at 6% -12%, rgba(52,211,153,.13), transparent 60%),
+      radial-gradient(1000px 620px at 102% 112%, rgba(251,191,36,.11), transparent 62%),
+      radial-gradient(900px 520px at 55% 48%, rgba(56,189,248,.07), transparent 70%),
+      var(--bg);
+    overflow:hidden;
+  }
+
+  .app{height:100vh;display:grid;grid-template-rows:64px 1fr 34px;}
+
+  /* ── top bar ─────────────────────────────────────────── */
+  .topbar{
+    display:flex;align-items:center;gap:22px;
+    padding:0 20px;
+    border-bottom:1px solid var(--line);
+    background:rgba(6,9,14,.62);
+    backdrop-filter:blur(20px);
+  }
+  .brand{display:flex;align-items:center;gap:11px;min-width:220px;}
+  .brand h1{font-size:16px;letter-spacing:.14em;margin:0;font-weight:650;text-transform:uppercase;}
+  .brand p{margin:1px 0 0;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);}
+  .datasets{display:flex;gap:8px;}
+  .chip{
+    appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);
+    font-size:12px;font-weight:550;padding:7px 13px;border-radius:999px;cursor:pointer;
+    transition:.2s;
+  }
+  .chip:hover{color:var(--text);border-color:var(--line-2);}
+  .chip.active{color:#04211b;background:linear-gradient(180deg,#7ff2db,#41d3b6);border-color:transparent;box-shadow:0 0 22px rgba(94,234,212,.28);}
+  .controls{margin-left:auto;display:flex;align-items:center;gap:14px;}
+  .seg{display:flex;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:3px;}
+  .seg button{
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    font-size:11.5px;font-weight:600;padding:7px 12px;border-radius:7px;cursor:pointer;transition:.2s;
+    letter-spacing:.01em;
+  }
+  .seg button.active{background:rgba(255,255,255,.10);color:var(--text);box-shadow:0 1px 0 rgba(255,255,255,.06) inset;}
+  .slider{display:flex;align-items:center;gap:9px;font-size:11px;color:var(--muted);transition:.2s;}
+  .slider.off{opacity:.35;}
+  .slider input{width:96px;accent-color:var(--accent);}
+  .slider b{color:var(--text);font-variant-numeric:tabular-nums;min-width:32px;text-align:right;font-weight:600;}
+  .run{
+    appearance:none;border:0;cursor:pointer;
+    display:flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:650;color:#04211b;
+    background:linear-gradient(180deg,#7ff2db,#37cfb0);
+    padding:9px 15px;border-radius:10px;
+    box-shadow:0 6px 24px rgba(55,207,176,.28), 0 1px 0 rgba(255,255,255,.35) inset;
+    transition:.2s;
+  }
+  .run:hover{transform:translateY(-1px);box-shadow:0 10px 30px rgba(55,207,176,.36);}
+  .run:active{transform:translateY(0);}
+  .run svg{width:12px;height:12px;}
+
+  /* ── workspace ───────────────────────────────────────── */
+  .workspace{
+    display:grid;grid-template-columns:292px 1fr 344px;gap:14px;
+    padding:14px 16px;min-height:0;
+  }
+  .panel{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;
+    backdrop-filter:blur(18px);display:flex;flex-direction:column;min-height:0;overflow:hidden;
+  }
+  .panel-head{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 18px 11px;
+  }
+  .panel-head h2{margin:0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:650;}
+  .panel-head .count{font-size:10.5px;color:var(--dim);font-variant-numeric:tabular-nums;}
+
+  /* left panel */
+  .search-wrap{padding:0 14px 10px;}
+  .search{
+    width:100%;appearance:none;border:1px solid var(--line);background:rgba(0,0,0,.25);
+    color:var(--text);font-size:12.5px;padding:9px 12px;border-radius:10px;outline:none;
+    transition:.2s;
+  }
+  .search::placeholder{color:var(--dim);}
+  .search:focus{border-color:rgba(94,234,212,.45);box-shadow:0 0 0 3px rgba(94,234,212,.10);}
+  .list{flex:1;overflow-y:auto;padding:0 8px 10px;}
+  .list::-webkit-scrollbar{width:8px;}
+  .list::-webkit-scrollbar-thumb{background:rgba(255,255,255,.10);border-radius:9px;}
+  .grp-title{
+    display:flex;align-items:center;justify-content:space-between;
+    font-size:9.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim);
+    padding:9px 10px 4px;font-weight:650;
+  }
+  .grp-title span{font-variant-numeric:tabular-nums;}
+  .sp-row{
+    width:100%;display:flex;align-items:center;gap:9px;
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    font-size:12.5px;font-weight:500;padding:5px 9px;border-radius:9px;cursor:pointer;
+    text-align:left;transition:.15s;
+  }
+  .sp-row:hover{background:rgba(255,255,255,.05);color:var(--text);}
+  .sp-row.on{background:rgba(94,234,212,.10);color:var(--text);box-shadow:inset 0 0 0 1px rgba(94,234,212,.25);}
+  .dot{width:8px;height:8px;border-radius:50%;flex:none;box-shadow:0 0 10px currentColor;}
+  .sp-name{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .sp-meta{font-size:10px;color:var(--dim);font-variant-numeric:tabular-nums;}
+  .empty{padding:14px 12px;font-size:11.5px;color:var(--dim);line-height:1.5;}
+
+  /* center stage */
+  .stage{
+    position:relative;display:flex;flex-direction:column;min-height:0;overflow:hidden;
+    border:1px solid var(--line);border-radius:18px;
+    background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.012));
+  }
+  .stage::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size:24px 24px;opacity:.5;
+    mask-image:radial-gradient(80% 80% at 50% 45%, #000 40%, transparent 100%);
+  }
+  .stage-head{
+    position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-start;
+    padding:18px 22px 0;gap:16px;
+  }
+  .eyebrow{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:650;}
+  .stage-head h2{margin:5px 0 3px;font-size:21px;font-weight:650;letter-spacing:-.01em;}
+  .stage-head p{margin:0;font-size:12px;color:var(--muted);}
+  .pills{display:flex;gap:7px;flex:none;padding-top:4px;}
+  .pill{
+    font-size:10.5px;font-weight:600;letter-spacing:.04em;color:var(--muted);
+    border:1px solid var(--line);background:rgba(0,0,0,.2);padding:6px 10px;border-radius:999px;
+    white-space:nowrap;
+  }
+  .pill.hot{color:var(--accent);border-color:rgba(94,234,212,.28);background:rgba(94,234,212,.07);}
+  #graph{position:relative;z-index:1;flex:1;width:100%;min-height:0;display:block;}
+
+  .edge{stroke:rgba(139,152,169,.16);stroke-width:1.1;fill:none;transition:stroke .45s, opacity .45s;}
+  .edge.cut{stroke:rgba(251,113,133,.42);stroke-dasharray:4 4;stroke-width:1.3;}
+  .edge.dead{stroke:rgba(148,163,184,.045);}
+  .edge.hot{stroke:rgba(94,234,212,.30);}
+
+  .node{cursor:pointer;}
+  .node .core{transition:fill .45s, stroke .45s, opacity .45s;}
+  .node .halo{fill:none;stroke:var(--accent);stroke-width:2;opacity:0;transition:opacity .35s;}
+  .node.selected .halo{opacity:.9;animation:pulse 2.2s ease-in-out infinite;}
+  @keyframes pulse{0%,100%{stroke-opacity:.35;}50%{stroke-opacity:.95;}}
+  .node .label{
+    fill:#cfd9e6;font-size:11.5px;font-weight:500;pointer-events:none;
+    paint-order:stroke;stroke:rgba(4,7,11,.9);stroke-width:3px;stroke-linejoin:round;
+    transition:opacity .45s, fill .45s;
+  }
+  .node .badge{transition:opacity .3s;}
+  .node .badge-txt{fill:#fff;font-size:7.5px;font-weight:700;pointer-events:none;text-anchor:middle;dominant-baseline:central;}
+  .node.dim{opacity:.58;}
+  .node.extinct .core{fill:var(--extinct);stroke:rgba(255,255,255,.12);}
+  .node.extinct .label{fill:#7c8798;opacity:.62;}
+  .node.removed .core{stroke:var(--danger);stroke-width:2.4;}
+  .node.removed .label{fill:var(--danger);font-weight:650;}
+
+  /* right panel */
+  .right{overflow-y:auto;}
+  .right::-webkit-scrollbar{width:8px;}
+  .right::-webkit-scrollbar-thumb{background:rgba(255,255,255,.10);border-radius:9px;}
+  .stat{display:flex;align-items:flex-end;gap:13px;padding:4px 18px 15px;}
+  .bignum{font-size:44px;line-height:.95;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;
+    background:linear-gradient(180deg,#fff,#9fb0c3);-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .stat-label{font-size:11px;color:var(--muted);line-height:1.5;padding-bottom:5px;}
+  .stat-label b{color:var(--text);font-weight:600;}
+  .stages{padding:0 18px 6px;display:flex;flex-direction:column;gap:8px;}
+  .stage-row{display:flex;align-items:center;gap:9px;}
+  .stage-k{width:14px;font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums;text-align:center;}
+  .track{flex:1;height:7px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;}
+  .track i{display:block;height:100%;border-radius:99px;transition:width .5s cubic-bezier(.2,.7,.2,1);}
+  .stage-v{width:18px;text-align:right;font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .sub-head{padding:16px 18px 9px;}
+  .rank{padding:0 10px 14px;display:flex;flex-direction:column;gap:2px;}
+  .rank-row{
+    width:100%;display:flex;align-items:center;gap:9px;
+    appearance:none;border:0;background:transparent;color:var(--muted);
+    padding:7px 8px;border-radius:8px;cursor:pointer;text-align:left;transition:.15s;
+    font-size:12px;
+  }
+  .rank-row:hover{background:rgba(255,255,255,.05);color:var(--text);}
+  .rank-row.on{background:rgba(94,234,212,.09);color:var(--text);}
+  .rk{width:14px;font-size:10px;color:var(--dim);font-variant-numeric:tabular-nums;text-align:center;}
+  .rn{width:86px;flex:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .rt{flex:1;height:5px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;}
+  .rt i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#f59e0b,#fb7185);transition:width .5s;}
+  .rv{width:16px;text-align:right;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;}
+  .note{
+    margin:4px 16px 16px;padding:11px 12px;border-radius:11px;
+    background:rgba(94,234,212,.055);border:1px solid rgba(94,234,212,.16);
+    font-size:10.5px;line-height:1.55;color:var(--muted);
+  }
+  .note b{color:var(--accent);font-weight:650;}
+
+  /* footer */
+  .statusbar{
+    display:flex;align-items:center;gap:9px;padding:0 20px;
+    border-top:1px solid var(--line);font-size:10.5px;color:var(--dim);
+    background:rgba(6,9,14,.55);backdrop-filter:blur(16px);
+  }
+  .statusbar .file{color:var(--muted);font-weight:600;}
+  .statusbar .sep{opacity:.4;}
+  .statusbar .mcp{margin-left:auto;color:var(--producer);display:flex;align-items:center;gap:6px;}
+  .statusbar .mcp::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--producer);box-shadow:0 0 8px var(--producer);}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M7 22 L15 7 L23 22" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1.3"/>
+        <circle cx="15" cy="7" r="3.1" fill="#5eead4"/>
+        <circle cx="7" cy="22" r="3.1" fill="#34d399"/>
+        <circle cx="23" cy="22" r="3.1" fill="#fbbf24"/>
+      </svg>
+      <div>
+        <h1>Trophic</h1>
+        <p>keystone explorer</p>
+      </div>
+    </div>
+
+    <div class="datasets">
+      <button class="chip active">Serengeti</button>
+      <button class="chip">Little Rock Lake</button>
+    </div>
+
+    <div class="controls">
+      <div class="seg" id="mode">
+        <button data-mode="obligate" class="active">Obligate-loss</button>
+        <button data-mode="energy">Energy-budget</button>
+      </div>
+      <label class="slider off" id="sliderWrap">
+        threshold <input type="range" min="30" max="80" value="50" id="threshold"><b id="thval">50%</b>
+      </label>
+      <button class="run" id="run">
+        <svg viewBox="0 0 12 12"><path d="M2 1.5 L10.5 6 L2 10.5 Z" fill="#04211b"/></svg>
+        Run cascade
+      </button>
+    </div>
+  </header>
+
+  <!-- workspace -->
+  <main class="workspace">
+
+    <!-- left: species -->
+    <aside class="panel">
+      <div class="panel-head"><h2>Species</h2><span class="count" id="taxaCount">26 taxa</span></div>
+      <div class="search-wrap">
+        <input class="search" id="search" placeholder="Search species…" autocomplete="off" />
+      </div>
+      <div class="list" id="speciesList"></div>
+    </aside>
+
+    <!-- center: graph -->
+    <section class="stage">
+      <div class="stage-head">
+        <div>
+          <span class="eyebrow">Simulation</span>
+          <h2 id="stageTitle">Removing Grass</h2>
+          <p id="stageSub">—</p>
+        </div>
+        <div class="pills">
+          <span class="pill hot" id="pillMode">Obligate-loss</span>
+          <span class="pill" id="pillStage">3 stages</span>
+        </div>
+      </div>
+      <svg id="graph" viewBox="0 0 1000 680" preserveAspectRatio="xMidYMid meet"></svg>
+    </section>
+
+    <!-- right: cascade + keystones -->
+    <aside class="panel right">
+      <div class="panel-head"><h2>Cascade</h2><span class="count">extinct by stage</span></div>
+      <div class="stat">
+        <div class="bignum" id="lostCount">5</div>
+        <div class="stat-label"><b>species lost</b><br><span id="stageCount">across 3 stages</span></div>
+      </div>
+      <div class="stages" id="stages"></div>
+
+      <div class="panel-head sub-head"><h2>Keystone ranking</h2><span class="count">by collapse</span></div>
+      <div class="rank" id="ranking"></div>
+
+      <div class="note">
+        <b>Rolled back.</b> Each cascade runs in a transaction and is discarded — the real
+        food web is never mutated.
+      </div>
+    </aside>
+  </main>
+
+  <!-- footer -->
+  <footer class="statusbar">
+    <span class="file">africa-serengeti.rl</span>
+    <span class="sep">·</span>
+    <span>single file</span>
+    <span class="sep">·</span>
+    <span>0.9 MB</span>
+    <span class="sep">·</span>
+    <span>read-only</span>
+    <span class="mcp">MCP ready</span>
+  </footer>
+</div>
+
+<script>
+/* ═══════════════════════════════════════════════════════════════
+   Trophic mockup — a simplified 26-taxa Serengeti teaching web.
+   Real build swaps this data for a Relate .rl store + Cypher.
+   ═══════════════════════════════════════════════════════════════ */
+const SPECIES = [
+  // 1 = producer, 2 = herbivore, 3 = predator, 4 = apex
+  {id:'grass',       name:'Grass',       level:1},
+  {id:'acacia',      name:'Acacia',      level:1},
+  {id:'shrubs',      name:'Shrubs',      level:1},
+  {id:'seeds',       name:'Seeds',       level:1},
+  {id:'fruit',       name:'Fruit',       level:1},
+  {id:'algae',       name:'Algae',       level:1},
+
+  {id:'wildebeest',  name:'Wildebeest',  level:2},
+  {id:'zebra',       name:'Zebra',       level:2},
+  {id:'buffalo',     name:'Buffalo',     level:2},
+  {id:'gazelle',     name:'Gazelle',     level:2},
+  {id:'elephant',    name:'Elephant',    level:2},
+  {id:'giraffe',     name:'Giraffe',     level:2},
+  {id:'impala',      name:'Impala',      level:2},
+  {id:'warthog',     name:'Warthog',     level:2},
+  {id:'hippo',       name:'Hippo',       level:2},
+  {id:'grasshopper', name:'Grasshopper', level:2},
+
+  {id:'cheetah',     name:'Cheetah',     level:3},
+  {id:'leopard',     name:'Leopard',     level:3},
+  {id:'wilddog',     name:'Wild dog',    level:3},
+  {id:'jackal',      name:'Jackal',      level:3},
+  {id:'serval',      name:'Serval',      level:3},
+  {id:'python',      name:'Python',      level:3},
+  {id:'mongoose',    name:'Mongoose',    level:3},
+
+  {id:'lion',        name:'Lion',        level:4},
+  {id:'hyena',       name:'Hyena',       level:4},
+  {id:'crocodile',   name:'Crocodile',   level:4},
+];
+
+// [prey, predator, energy weight]
+const EDGES = [
+  ['grass','wildebeest',3],['grass','zebra',3],['grass','buffalo',3],
+  ['grass','gazelle',2],['grass','elephant',2],['grass','hippo',2],['grass','grasshopper',1],
+  ['acacia','giraffe',3],['acacia','elephant',1],['acacia','impala',1],
+  ['shrubs','impala',3],['shrubs','gazelle',1],['shrubs','warthog',2],
+  ['seeds','grasshopper',2],['seeds','warthog',1],['seeds','gazelle',1],
+  ['fruit','impala',2],['fruit','elephant',1],
+  ['algae','hippo',2],
+
+  ['wildebeest','lion',3],['wildebeest','hyena',2],['wildebeest','wilddog',3],['wildebeest','crocodile',2],
+  ['zebra','lion',2],['zebra','hyena',2],['zebra','wilddog',2],['zebra','crocodile',1],
+  ['buffalo','lion',2],['buffalo','hyena',2],['buffalo','wilddog',2],
+  ['gazelle','cheetah',3],['gazelle','leopard',2],['gazelle','lion',1],
+  ['elephant','lion',1],
+  ['giraffe','lion',1],['giraffe','leopard',2],
+  ['impala','cheetah',2],['impala','leopard',2],['impala','lion',1],
+  ['warthog','lion',1],['warthog','leopard',1],
+  ['hippo','crocodile',3],['hippo','lion',1],
+  ['grasshopper','serval',2],['grasshopper','mongoose',2],['grasshopper','python',1],
+
+  ['cheetah','lion',2],['cheetah','hyena',1],
+  ['leopard','lion',2],['leopard','hyena',1],
+  ['wilddog','lion',1],['wilddog','hyena',2],
+  ['jackal','lion',1],['jackal','hyena',2],
+  ['serval','leopard',2],['serval','python',1],
+  ['python','crocodile',2],['python','lion',1],
+  ['mongoose','python',2],['mongoose','serval',1],
+];
+
+// adjacency
+const OUT = {}, INC = {};
+SPECIES.forEach(s => { OUT[s.id] = []; INC[s.id] = []; });
+EDGES.forEach(([a,b,w]) => { OUT[a].push({to:b,w}); INC[b].push({from:a,w}); });
+
+/* ── simulation ────────────────────────────────────────── */
+function simulate(removeId, mode, thr){
+  const alive = new Set(SPECIES.map(s => s.id));
+  alive.delete(removeId);
+  const stages = [];
+  while(true){
+    const dying = [];
+    for(const s of SPECIES){
+      if(!alive.has(s.id)) continue;
+      if(s.level === 1) continue;              // producers use sunlight
+      let total = 0, remaining = 0;
+      for(const e of INC[s.id]){
+        total += e.w;
+        if(alive.has(e.from)) remaining += e.w;
+      }
+      if(total === 0) continue;
+      if(mode === 'obligate'){
+        if(remaining === 0) dying.push(s.id);
+      } else {
+        if(remaining < thr * total) dying.push(s.id);
+      }
+    }
+    if(!dying.length) break;
+    dying.forEach(id => alive.delete(id));
+    stages.push(dying);
+  }
+  return stages;
+}
+
+const GROUP = {1:'var(--producer)',2:'var(--herbivore)',3:'var(--predator)',4:'var(--apex)'};
+const STAGE_COLORS = ['#f59e0b','#f97316','#ef4444','#dc2626','#b91c1c','#7f1d1d'];
+const stageColor = n => STAGE_COLORS[Math.min(n-1, STAGE_COLORS.length-1)];
+
+/* ── deterministic layout ──────────────────────────────── */
+const rnd = n => { const x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); };
+const W = 1000, H = 680;
+const COLX = {1:142, 2:408, 3:672, 4:884};
+const byLevel = {};
+SPECIES.forEach(s => { (byLevel[s.level] ||= []).push(s); });
+Object.keys(byLevel).forEach(lv => {
+  const arr = byLevel[lv].sort((a,b) => a.name.localeCompare(b.name));
+  const n = arr.length, top = 72, bot = 630, step = (bot - top) / n;
+  arr.forEach((s,i) => {
+    const jx = (rnd(lv*31 + i*17) - .5) * 26;
+    const jy = (rnd(lv*13 + i*29) - .5) * 16;
+    s.x = COLX[lv] + jx;
+    s.y = top + step*(i + .5) + jy;
+    s.r = 9 + Math.min(9, Math.sqrt(OUT[s.id].length + INC[s.id].length) * 2.4);
+  });
+});
+
+/* ── SVG setup ─────────────────────────────────────────── */
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.getElementById('graph');
+const gEdges = document.createElementNS(NS,'g');
+const gNodes = document.createElementNS(NS,'g');
+svg.append(gEdges, gNodes);
+
+const edgeRefs = new Map();
+const nodeRefs = {};
+
+function edgePath(a,b){
+  const mx = (a.x+b.x)/2, my = (a.y+b.y)/2;
+  let nx = -(b.y-a.y), ny = (b.x-a.x);
+  const len = Math.hypot(nx,ny) || 1;
+  const mag = Math.min(54, 0.10 * Math.hypot(b.x-a.x, b.y-a.y));
+  const cx = mx + (nx/len)*mag, cy = my + (ny/len)*mag;
+  return `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`;
+}
+
+EDGES.forEach(([a,b,w]) => {
+  const sa = SPECIES.find(s=>s.id===a), sb = SPECIES.find(s=>s.id===b);
+  const p = document.createElementNS(NS,'path');
+  p.setAttribute('d', edgePath(sa,sb));
+  p.setAttribute('class','edge');
+  gEdges.appendChild(p);
+  edgeRefs.set(a+'|'+b, p);
+});
+
+SPECIES.forEach(s => {
+  const g = document.createElementNS(NS,'g');
+  g.setAttribute('class','node');
+  g.dataset.id = s.id;
+
+  const halo = document.createElementNS(NS,'circle');
+  halo.setAttribute('class','halo');
+  halo.setAttribute('cx',s.x); halo.setAttribute('cy',s.y); halo.setAttribute('r',s.r+7);
+
+  const core = document.createElementNS(NS,'circle');
+  core.setAttribute('class','core');
+  core.setAttribute('cx',s.x); core.setAttribute('cy',s.y); core.setAttribute('r',s.r);
+  core.style.fill = GROUP[s.level];
+
+  const label = document.createElementNS(NS,'text');
+  label.setAttribute('class','label');
+  label.setAttribute('dominant-baseline','central');
+  const left = s.level === 4;
+  label.setAttribute('x', left ? s.x - s.r - 7 : s.x + s.r + 7);
+  label.setAttribute('y', s.y + 0.5);
+  label.setAttribute('text-anchor', left ? 'end' : 'start');
+  label.textContent = s.name;
+
+  const badge = document.createElementNS(NS,'circle');
+  badge.setAttribute('class','badge');
+  badge.setAttribute('cx', s.x + s.r*0.72);
+  badge.setAttribute('cy', s.y - s.r*0.72);
+  badge.setAttribute('r', 7.5);
+  badge.style.display = 'none';
+
+  const badgeTxt = document.createElementNS(NS,'text');
+  badgeTxt.setAttribute('class','badge-txt');
+  badgeTxt.setAttribute('x', s.x + s.r*0.72);
+  badgeTxt.setAttribute('y', s.y - s.r*0.72 + .5);
+  badgeTxt.style.display = 'none';
+
+  g.append(halo, core, label, badge, badgeTxt);
+  g.addEventListener('click', () => selectSpecies(s.id, true));
+  gNodes.appendChild(g);
+
+  nodeRefs[s.id] = {g, halo, core, label, badge, badgeTxt};
+});
+
+/* ── state ─────────────────────────────────────────────── */
+let selected = null;
+let mode = 'obligate';
+let thr = 0.5;
+let stages = [];
+
+function stagesToMap(){
+  const m = new Map();
+  stages.forEach((arr,i) => arr.forEach(id => { if(!m.has(id)) m.set(id, i+1); }));
+  return m;
+}
+
+function paint(ext){
+  for(const s of SPECIES){
+    const ref = nodeRefs[s.id];
+    const st = ext.get(s.id);
+    const isRemoved = s.id === selected;
+    ref.g.classList.toggle('extinct', !!st);
+    ref.g.classList.toggle('removed', isRemoved);
+    ref.g.classList.toggle('selected', s.id === selected);
+
+    if(isRemoved){
+      ref.badge.style.display = '';
+      ref.badge.style.fill = 'var(--danger)';
+      ref.badgeTxt.textContent = '×';
+      ref.badgeTxt.style.display = '';
+    } else if(st){
+      ref.badge.style.display = '';
+      ref.badge.style.fill = stageColor(st);
+      ref.badgeTxt.textContent = st;
+      ref.badgeTxt.style.display = '';
+    } else {
+      ref.badge.style.display = 'none';
+      ref.badgeTxt.style.display = 'none';
+    }
+  }
+  for(const [key, ref] of edgeRefs){
+    const [a,b] = key.split('|');
+    const cut = a === selected || b === selected;
+    const dead = !cut && (ext.has(a) || ext.has(b));
+    ref.classList.toggle('cut', cut);
+    ref.classList.toggle('dead', dead);
+    ref.classList.toggle('hot', false);
+  }
+}
+
+/* ── panels ────────────────────────────────────────────── */
+const groups = [
+  {lv:1,label:'Producers'},{lv:2,label:'Herbivores'},
+  {lv:3,label:'Predators'},{lv:4,label:'Apex'},
+];
+
+function renderList(filter=''){
+  const q = filter.trim().toLowerCase();
+  let html = '';
+  for(const g of groups){
+    const rows = SPECIES
+      .filter(s => s.level === g.lv && (!q || s.name.toLowerCase().includes(q)))
+      .sort((a,b) => a.name.localeCompare(b.name));
+    if(!rows.length) continue;
+    html += `<div class="grp-title">${g.label}<span>${rows.length}</span></div>`;
+    html += rows.map(s => `
+      <button class="sp-row ${s.id===selected?'on':''}" data-id="${s.id}">
+        <i class="dot" style="background:${GROUP[s.level]};color:${GROUP[s.level]}"></i>
+        <span class="sp-name">${s.name}</span>
+        <span class="sp-meta">${INC[s.id].length}</span>
+      </button>`).join('');
+  }
+  document.getElementById('speciesList').innerHTML = html || `<div class="empty">No species match “${filter}”.</div>`;
+}
+
+function computeRanking(){
+  return SPECIES
+    .map(s => ({s, count: simulate(s.id, mode, thr).reduce((a,b)=>a+b.length,0)}))
+    .sort((a,b) => b.count - a.count || a.s.name.localeCompare(b.s.name));
+}
+
+function renderRanking(ranking){
+  const max = Math.max(1, ranking[0] ? ranking[0].count : 1);
+  document.getElementById('ranking').innerHTML = ranking.slice(0,5).map((r,i) => `
+    <button class="rank-row ${r.s.id===selected?'on':''}" data-id="${r.s.id}">
+      <span class="rk">${i+1}</span>
+      <span class="rn">${r.s.name}</span>
+      <span class="rt"><i style="width:${Math.max(r.count?3:0, r.count/max*100)}%"></i></span>
+      <span class="rv">${r.count}</span>
+    </button>`).join('');
+}
+
+function renderRight(){
+  const lost = stages.reduce((a,b)=>a+b.length,0);
+  document.getElementById('lostCount').textContent = lost;
+  document.getElementById('stageCount').textContent =
+    stages.length ? `across ${stages.length} stage${stages.length===1?'':'s'}` : 'no secondary loss';
+  const max = Math.max(1, ...stages.map(a=>a.length));
+  document.getElementById('stages').innerHTML = stages.length
+    ? stages.map((arr,i) => `
+        <div class="stage-row">
+          <span class="stage-k" style="color:${stageColor(i+1)}">${i+1}</span>
+          <div class="track"><i style="width:${Math.max(8, arr.length/max*100)}%;background:${stageColor(i+1)}"></i></div>
+          <span class="stage-v">${arr.length}</span>
+        </div>`).join('')
+    : `<div class="empty">Nothing else starves — this species is not a keystone.</div>`;
+}
+
+function updateHeader(){
+  const name = SPECIES.find(s=>s.id===selected).name;
+  document.getElementById('stageTitle').textContent = `Removing ${name}`;
+  const lost = stages.reduce((a,b)=>a+b.length,0);
+  document.getElementById('stageSub').textContent =
+    lost ? `${lost} of ${SPECIES.length} species collapse as a consequence.`
+         : `No cascade — ${name} is not a keystone in this web.`;
+  document.getElementById('pillMode').textContent = mode === 'obligate' ? 'Obligate-loss' : 'Energy-budget';
+  document.getElementById('pillStage').textContent =
+    stages.length ? `${stages.length} stage${stages.length===1?'':'s'}` : 'no cascade';
+}
+
+/* ── actions ───────────────────────────────────────────── */
+function refresh(paintNow=true){
+  const ranking = computeRanking();
+  if(!selected) selected = ranking[0].s.id;
+  stages = simulate(selected, mode, thr);
+  renderList(document.getElementById('search').value);
+  renderRanking(ranking);
+  renderRight();
+  updateHeader();
+  if(paintNow) paint(stagesToMap());
+}
+
+function selectSpecies(id, animate){
+  selected = id;
+  stages = simulate(id, mode, thr);
+  renderList(document.getElementById('search').value);
+  renderRanking(computeRanking());
+  renderRight();
+  updateHeader();
+  paint(animate ? new Map() : stagesToMap());
+  if(animate) animateCascade();
+}
+
+function animateCascade(){
+  const target = stages;
+  const ext = new Map();
+  let i = 0;
+  const tick = () => {
+    if(i >= target.length) return;
+    target[i].forEach(id => ext.set(id, i+1));
+    paint(ext);
+    i++;
+    setTimeout(tick, 480);
+  };
+  setTimeout(tick, 140);
+}
+
+/* ── wiring ────────────────────────────────────────────── */
+document.getElementById('speciesList').addEventListener('click', e => {
+  const b = e.target.closest('.sp-row');
+  if(b) selectSpecies(b.dataset.id, true);
+});
+document.getElementById('ranking').addEventListener('click', e => {
+  const b = e.target.closest('.rank-row');
+  if(b) selectSpecies(b.dataset.id, true);
+});
+document.getElementById('search').addEventListener('input', e => renderList(e.target.value));
+
+document.querySelectorAll('#mode button').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#mode button').forEach(b => b.classList.toggle('active', b===btn));
+    mode = btn.dataset.mode;
+    document.getElementById('sliderWrap').classList.toggle('off', mode === 'obligate');
+    refresh();
+  });
+});
+
+const threshold = document.getElementById('threshold');
+threshold.addEventListener('input', () => {
+  thr = +threshold.value / 100;
+  document.getElementById('thval').textContent = threshold.value + '%';
+  if(mode === 'energy') refresh();
+});
+
+document.getElementById('run').addEventListener('click', () => animateCascade());
+
+/* ── boot ──────────────────────────────────────────────── */
+refresh();
+</script>
+</body>
+</html>

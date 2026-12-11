@@ -1,0 +1,13404 @@
+{
+ "dataset": {
+  "name": "Florida Bay",
+  "source": "SNAP / Ulanowicz, Bondavalli & Egnotovich (1997)",
+  "citation": "Network analysis of trophic dynamics in South Florida ecosystems, Annual Report to the USGS Biological Resources Division.",
+  "nodes": 125,
+  "edges": 1938,
+  "raw_edges": 1938,
+  "dropped_infrastructure": [
+   "Input",
+   "Output",
+   "Respiration"
+  ],
+  "assumptions": [
+   "Binary web: energy is a link-count proxy (1.0 per edge).",
+   "Producer/detritus compartments are basal and never starve.",
+   "Link confidence is a provenance prior (0.82-0.95), not ground truth."
+  ]
+ },
+ "width": 1000,
+ "height": 820,
+ "species": [
+  {
+   "id": 0,
+   "name": "2um Spherical Phytoplankt",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 15,
+   "x": 84.4,
+   "y": 290.2,
+   "r": 6.51,
+   "label": false
+  },
+  {
+   "id": 1,
+   "name": "Synedococcus",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 23,
+   "x": 86.8,
+   "y": 209.0,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 2,
+   "name": "Oscillatoria",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 10,
+   "x": 93.5,
+   "y": 667.2,
+   "r": 6.01,
+   "label": false
+  },
+  {
+   "id": 3,
+   "name": "Small Diatoms (<20um)",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 12,
+   "x": 82.8,
+   "y": 622.8,
+   "r": 6.22,
+   "label": false
+  },
+  {
+   "id": 4,
+   "name": "Big Diatoms (>20um)",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 14,
+   "x": 100.0,
+   "y": 370.9,
+   "r": 6.42,
+   "label": false
+  },
+  {
+   "id": 5,
+   "name": "Dinoflagellates",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 13,
+   "x": 95.7,
+   "y": 536.7,
+   "r": 6.32,
+   "label": false
+  },
+  {
+   "id": 6,
+   "name": "Other Phytoplankton",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 13,
+   "x": 86.9,
+   "y": 579.6,
+   "r": 6.32,
+   "label": false
+  },
+  {
+   "id": 7,
+   "name": "Benthic Phytoplankton",
+   "group": "Demersal Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 17,
+   "x": 98.4,
+   "y": 252.7,
+   "r": 6.69,
+   "label": false
+  },
+  {
+   "id": 8,
+   "name": "Thalassia",
+   "group": "Seagrass Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 15,
+   "x": 84.4,
+   "y": 335.7,
+   "r": 6.51,
+   "label": false
+  },
+  {
+   "id": 9,
+   "name": "Halodule",
+   "group": "Seagrass Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 14,
+   "x": 107.5,
+   "y": 419.7,
+   "r": 6.42,
+   "label": false
+  },
+  {
+   "id": 10,
+   "name": "Syringodium",
+   "group": "Seagrass Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 14,
+   "x": 99.0,
+   "y": 458.3,
+   "r": 6.42,
+   "label": false
+  },
+  {
+   "id": 11,
+   "name": "Roots",
+   "group": "",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 1,
+   "x": 95.0,
+   "y": 748.6,
+   "r": 4.5,
+   "label": false
+  },
+  {
+   "id": 12,
+   "name": "Drift Algae",
+   "group": "Algae Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 8,
+   "x": 95.5,
+   "y": 707.0,
+   "r": 5.78,
+   "label": false
+  },
+  {
+   "id": 13,
+   "name": "Epiphytes",
+   "group": "Algae Producer",
+   "role": "producer",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 0,
+   "outdeg": 23,
+   "x": 95.2,
+   "y": 168.2,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 14,
+   "name": "Free Bacteria",
+   "group": "Microbial Microfauna",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 1,
+   "outdeg": 10,
+   "x": 266.9,
+   "y": 653.4,
+   "r": 6.12,
+   "label": false
+  },
+  {
+   "id": 15,
+   "name": "Water Flagellates",
+   "group": "Microbial Microfauna",
+   "role": "primary",
+   "level": 2.2,
+   "basal": false,
+   "indeg": 5,
+   "outdeg": 10,
+   "x": 425.7,
+   "y": 82.3,
+   "r": 6.51,
+   "label": false
+  },
+  {
+   "id": 16,
+   "name": "Water Cilitaes",
+   "group": "Microbial Microfauna",
+   "role": "primary",
+   "level": 2.244,
+   "basal": false,
+   "indeg": 9,
+   "outdeg": 8,
+   "x": 427.5,
+   "y": 118.8,
+   "r": 6.69,
+   "label": false
+  },
+  {
+   "id": 17,
+   "name": "Acartia Tonsa",
+   "group": "Zooplankton Microfauna",
+   "role": "primary",
+   "level": 2.313,
+   "basal": false,
+   "indeg": 11,
+   "outdeg": 27,
+   "x": 403.9,
+   "y": 157.7,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 18,
+   "name": "Oithona nana",
+   "group": "Zooplankton Microfauna",
+   "role": "primary",
+   "level": 2.313,
+   "basal": false,
+   "indeg": 11,
+   "outdeg": 27,
+   "x": 422.2,
+   "y": 191.8,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 19,
+   "name": "Paracalanus",
+   "group": "Zooplankton Microfauna",
+   "role": "primary",
+   "level": 2.313,
+   "basal": false,
+   "indeg": 11,
+   "outdeg": 27,
+   "x": 404.3,
+   "y": 229.4,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 20,
+   "name": "Other Copepoda",
+   "group": "Zooplankton Microfauna",
+   "role": "primary",
+   "level": 2.367,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 27,
+   "x": 416.5,
+   "y": 415.6,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 21,
+   "name": "Meroplankton",
+   "group": "Zooplankton Microfauna",
+   "role": "secondary",
+   "level": 2.946,
+   "basal": false,
+   "indeg": 7,
+   "outdeg": 12,
+   "x": 564.3,
+   "y": 182.0,
+   "r": 6.85,
+   "label": false
+  },
+  {
+   "id": 22,
+   "name": "Other Zooplankton",
+   "group": "Zooplankton Microfauna",
+   "role": "primary",
+   "level": 2.313,
+   "basal": false,
+   "indeg": 11,
+   "outdeg": 19,
+   "x": 427.1,
+   "y": 269.9,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 23,
+   "name": "Benthic Flagellates",
+   "group": "Sediment Organism Microfauna",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 2,
+   "outdeg": 11,
+   "x": 264.0,
+   "y": 571.5,
+   "r": 6.32,
+   "label": false
+  },
+  {
+   "id": 24,
+   "name": "Benthic Ciliates",
+   "group": "Sediment Organism Microfauna",
+   "role": "primary",
+   "level": 2.333,
+   "basal": false,
+   "indeg": 3,
+   "outdeg": 10,
+   "x": 405.1,
+   "y": 302.8,
+   "r": 6.32,
+   "label": false
+  },
+  {
+   "id": 25,
+   "name": "Meiofauna",
+   "group": "Sediment Organism Microfauna",
+   "role": "secondary",
+   "level": 2.583,
+   "basal": false,
+   "indeg": 4,
+   "outdeg": 16,
+   "x": 409.9,
+   "y": 641.4,
+   "r": 6.93,
+   "label": false
+  },
+  {
+   "id": 26,
+   "name": "Sponges",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.344,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 12,
+   "x": 422.7,
+   "y": 376.4,
+   "r": 7.08,
+   "label": false
+  },
+  {
+   "id": 27,
+   "name": "Coral",
+   "group": "",
+   "role": "secondary",
+   "level": 2.946,
+   "basal": false,
+   "indeg": 7,
+   "outdeg": 4,
+   "x": 568.3,
+   "y": 215.7,
+   "r": 6.12,
+   "label": false
+  },
+  {
+   "id": 28,
+   "name": "Other Cnidaridae",
+   "group": "Macroinvertebrates",
+   "role": "predator",
+   "level": 3.581,
+   "basal": false,
+   "indeg": 17,
+   "outdeg": 8,
+   "x": 740.2,
+   "y": 263.3,
+   "r": 7.3,
+   "label": false
+  },
+  {
+   "id": 29,
+   "name": "Echinoderma",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.955,
+   "basal": false,
+   "indeg": 21,
+   "outdeg": 12,
+   "x": 571.7,
+   "y": 248.0,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 30,
+   "name": "Bivalves",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.344,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 44,
+   "x": 404.6,
+   "y": 338.4,
+   "r": 8.94,
+   "label": true
+  },
+  {
+   "id": 31,
+   "name": "Detritivorous Gastropods",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.653,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 38,
+   "x": 407.5,
+   "y": 674.5,
+   "r": 8.44,
+   "label": true
+  },
+  {
+   "id": 32,
+   "name": "Epiphytic Gastropods",
+   "group": "",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 1,
+   "outdeg": 24,
+   "x": 249.5,
+   "y": 412.6,
+   "r": 7.3,
+   "label": false
+  },
+  {
+   "id": 33,
+   "name": "Predatory Gastropods",
+   "group": "Macroinvertebrates",
+   "role": "apex",
+   "level": 4.195,
+   "basal": false,
+   "indeg": 5,
+   "outdeg": 23,
+   "x": 744.9,
+   "y": 759.3,
+   "r": 7.5,
+   "label": false
+  },
+  {
+   "id": 34,
+   "name": "Detritivorous Polychaetes",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.467,
+   "basal": false,
+   "indeg": 5,
+   "outdeg": 35,
+   "x": 405.0,
+   "y": 526.5,
+   "r": 8.23,
+   "label": false
+  },
+  {
+   "id": 35,
+   "name": "Predatory Polychaetes",
+   "group": "Macroinvertebrates",
+   "role": "predator",
+   "level": 3.198,
+   "basal": false,
+   "indeg": 14,
+   "outdeg": 35,
+   "x": 581.2,
+   "y": 453.0,
+   "r": 8.7,
+   "label": true
+  },
+  {
+   "id": 36,
+   "name": "Suspension Feeding Polych",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.508,
+   "basal": false,
+   "indeg": 12,
+   "outdeg": 36,
+   "x": 427.2,
+   "y": 603.7,
+   "r": 8.65,
+   "label": true
+  },
+  {
+   "id": 37,
+   "name": "Macrobenthos",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.653,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 31,
+   "x": 424.2,
+   "y": 713.6,
+   "r": 8.06,
+   "label": false
+  },
+  {
+   "id": 38,
+   "name": "Benthic Crustaceans",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.467,
+   "basal": false,
+   "indeg": 5,
+   "outdeg": 34,
+   "x": 407.5,
+   "y": 562.4,
+   "r": 8.17,
+   "label": false
+  },
+  {
+   "id": 39,
+   "name": "Detritivorous Amphipods",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.467,
+   "basal": false,
+   "indeg": 5,
+   "outdeg": 37,
+   "x": 405.4,
+   "y": 491.3,
+   "r": 8.34,
+   "label": true
+  },
+  {
+   "id": 40,
+   "name": "Herbivorous Amphipods",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 36,
+   "x": 267.9,
+   "y": 185.3,
+   "r": 8.34,
+   "label": false
+  },
+  {
+   "id": 41,
+   "name": "Isopods",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 4,
+   "outdeg": 30,
+   "x": 263.8,
+   "y": 261.2,
+   "r": 7.88,
+   "label": false
+  },
+  {
+   "id": 42,
+   "name": "Herbivorous Shrimp",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 2,
+   "outdeg": 61,
+   "x": 253.9,
+   "y": 101.3,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 43,
+   "name": "Predatory Shrimp",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.97,
+   "basal": false,
+   "indeg": 14,
+   "outdeg": 61,
+   "x": 586.9,
+   "y": 281.8,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 44,
+   "name": "Pink Shrimp",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.708,
+   "basal": false,
+   "indeg": 16,
+   "outdeg": 55,
+   "x": 404.6,
+   "y": 753.4,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 45,
+   "name": "Thor Floridanus",
+   "group": "",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 1,
+   "outdeg": 27,
+   "x": 250.2,
+   "y": 335.6,
+   "r": 7.5,
+   "label": false
+  },
+  {
+   "id": 46,
+   "name": "Lobster",
+   "group": "",
+   "role": "predator",
+   "level": 3.472,
+   "basal": false,
+   "indeg": 8,
+   "outdeg": 21,
+   "x": 733.6,
+   "y": 130.9,
+   "r": 7.57,
+   "label": false
+  },
+  {
+   "id": 47,
+   "name": "Detritivorous Crabs",
+   "group": "Macroinvertebrates",
+   "role": "primary",
+   "level": 2.396,
+   "basal": false,
+   "indeg": 4,
+   "outdeg": 31,
+   "x": 407.0,
+   "y": 454.9,
+   "r": 7.94,
+   "label": false
+  },
+  {
+   "id": 48,
+   "name": "Omnivorous Crabs",
+   "group": "Macroinvertebrates",
+   "role": "secondary",
+   "level": 2.871,
+   "basal": false,
+   "indeg": 12,
+   "outdeg": 46,
+   "x": 569.7,
+   "y": 144.4,
+   "r": 9.13,
+   "label": true
+  },
+  {
+   "id": 49,
+   "name": "Predatory Crabs",
+   "group": "Macroinvertebrates",
+   "role": "predator",
+   "level": 3.264,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 16,
+   "x": 573.0,
+   "y": 546.9,
+   "r": 7.08,
+   "label": false
+  },
+  {
+   "id": 50,
+   "name": "Callinectus sapidus",
+   "group": "Macroinvertebrates",
+   "role": "predator",
+   "level": 3.264,
+   "basal": false,
+   "indeg": 6,
+   "outdeg": 30,
+   "x": 584.9,
+   "y": 517.4,
+   "r": 8.0,
+   "label": false
+  },
+  {
+   "id": 51,
+   "name": "Stone Crab",
+   "group": "",
+   "role": "predator",
+   "level": 3.857,
+   "basal": false,
+   "indeg": 7,
+   "outdeg": 7,
+   "x": 731.1,
+   "y": 386.2,
+   "r": 6.42,
+   "label": false
+  },
+  {
+   "id": 52,
+   "name": "Sharks",
+   "group": "",
+   "role": "apex",
+   "level": 4.284,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 1,
+   "x": 895.5,
+   "y": 139.4,
+   "r": 7.57,
+   "label": false
+  },
+  {
+   "id": 53,
+   "name": "Rays",
+   "group": "",
+   "role": "predator",
+   "level": 3.839,
+   "basal": false,
+   "indeg": 16,
+   "outdeg": 3,
+   "x": 741.2,
+   "y": 355.1,
+   "r": 6.85,
+   "label": false
+  },
+  {
+   "id": 54,
+   "name": "Tarpon",
+   "group": "",
+   "role": "apex",
+   "level": 4.421,
+   "basal": false,
+   "indeg": 29,
+   "outdeg": 4,
+   "x": 903.7,
+   "y": 338.8,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 55,
+   "name": "Bonefish",
+   "group": "",
+   "role": "apex",
+   "level": 3.938,
+   "basal": false,
+   "indeg": 24,
+   "outdeg": 2,
+   "x": 738.2,
+   "y": 446.3,
+   "r": 7.37,
+   "label": false
+  },
+  {
+   "id": 56,
+   "name": "Sardines",
+   "group": "Pelagic Fishes",
+   "role": "predator",
+   "level": 3.468,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 28,
+   "x": 722.4,
+   "y": 116.9,
+   "r": 8.65,
+   "label": true
+  },
+  {
+   "id": 57,
+   "name": "Anchovy",
+   "group": "Pelagic Fishes",
+   "role": "predator",
+   "level": 3.48,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 13,
+   "x": 726.6,
+   "y": 149.0,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 58,
+   "name": "Bay Anchovy",
+   "group": "Pelagic Fishes",
+   "role": "predator",
+   "level": 3.362,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 32,
+   "x": 577.5,
+   "y": 682.5,
+   "r": 8.5,
+   "label": true
+  },
+  {
+   "id": 59,
+   "name": "Lizardfish",
+   "group": "Benthic Fishes",
+   "role": "apex",
+   "level": 4.169,
+   "basal": false,
+   "indeg": 17,
+   "outdeg": 10,
+   "x": 743.0,
+   "y": 747.8,
+   "r": 7.44,
+   "label": false
+  },
+  {
+   "id": 60,
+   "name": "Catfish",
+   "group": "Benthic Fishes",
+   "role": "predator",
+   "level": 3.876,
+   "basal": false,
+   "indeg": 22,
+   "outdeg": 9,
+   "x": 732.8,
+   "y": 418.3,
+   "r": 7.7,
+   "label": false
+  },
+  {
+   "id": 61,
+   "name": "Eels",
+   "group": "Demersal Fishes",
+   "role": "apex",
+   "level": 4.034,
+   "basal": false,
+   "indeg": 21,
+   "outdeg": 16,
+   "x": 724.2,
+   "y": 558.8,
+   "r": 8.06,
+   "label": false
+  },
+  {
+   "id": 62,
+   "name": "Toadfish",
+   "group": "Benthic Fishes",
+   "role": "apex",
+   "level": 4.019,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 22,
+   "x": 740.9,
+   "y": 509.0,
+   "r": 7.94,
+   "label": false
+  },
+  {
+   "id": 63,
+   "name": "Brotalus",
+   "group": "Demersal Fishes",
+   "role": "apex",
+   "level": 4.019,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 10,
+   "x": 741.1,
+   "y": 526.2,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 64,
+   "name": "Halfbeaks",
+   "group": "Pelagic Fishes",
+   "role": "secondary",
+   "level": 2.856,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 13,
+   "x": 582.1,
+   "y": 112.9,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 65,
+   "name": "Needlefish",
+   "group": "Pelagic Fishes",
+   "role": "apex",
+   "level": 4.067,
+   "basal": false,
+   "indeg": 12,
+   "outdeg": 14,
+   "x": 729.8,
+   "y": 652.1,
+   "r": 7.37,
+   "label": false
+  },
+  {
+   "id": 66,
+   "name": "Other Killifish",
+   "group": "",
+   "role": "predator",
+   "level": 3.106,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 11,
+   "x": 576.9,
+   "y": 318.4,
+   "r": 7.7,
+   "label": false
+  },
+  {
+   "id": 67,
+   "name": "Goldspotted killifish",
+   "group": "Demersal Fishes",
+   "role": "predator",
+   "level": 3.467,
+   "basal": false,
+   "indeg": 22,
+   "outdeg": 38,
+   "x": 745.9,
+   "y": 100.7,
+   "r": 9.22,
+   "label": true
+  },
+  {
+   "id": 68,
+   "name": "Rainwater killifish",
+   "group": "Demersal Fishes",
+   "role": "predator",
+   "level": 3.169,
+   "basal": false,
+   "indeg": 23,
+   "outdeg": 33,
+   "x": 585.6,
+   "y": 385.0,
+   "r": 9.04,
+   "label": true
+  },
+  {
+   "id": 69,
+   "name": "Snook",
+   "group": "",
+   "role": "predator",
+   "level": 3.845,
+   "basal": false,
+   "indeg": 19,
+   "outdeg": 3,
+   "x": 742.6,
+   "y": 372.4,
+   "r": 7.08,
+   "label": false
+  },
+  {
+   "id": 70,
+   "name": "Sailfin Molly",
+   "group": "",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 9,
+   "outdeg": 12,
+   "x": 261.9,
+   "y": 493.4,
+   "r": 7.01,
+   "label": false
+  },
+  {
+   "id": 71,
+   "name": "Silverside",
+   "group": "Pelagic Fishes",
+   "role": "predator",
+   "level": 3.362,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 24,
+   "x": 566.6,
+   "y": 719.5,
+   "r": 8.06,
+   "label": false
+  },
+  {
+   "id": 72,
+   "name": "Other Horsefish",
+   "group": "",
+   "role": "predator",
+   "level": 3.325,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 20,
+   "x": 563.0,
+   "y": 587.3,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 73,
+   "name": "Gulf Pipefish",
+   "group": "",
+   "role": "predator",
+   "level": 3.349,
+   "basal": false,
+   "indeg": 14,
+   "outdeg": 21,
+   "x": 568.7,
+   "y": 653.3,
+   "r": 7.94,
+   "label": false
+  },
+  {
+   "id": 74,
+   "name": "Dwarf Seahorse",
+   "group": "",
+   "role": "predator",
+   "level": 3.325,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 17,
+   "x": 568.2,
+   "y": 618.8,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 75,
+   "name": "Grouper",
+   "group": "",
+   "role": "apex",
+   "level": 4.277,
+   "basal": false,
+   "indeg": 30,
+   "outdeg": 1,
+   "x": 907.2,
+   "y": 87.7,
+   "r": 7.7,
+   "label": false
+  },
+  {
+   "id": 76,
+   "name": "Jacks",
+   "group": "",
+   "role": "apex",
+   "level": 4.056,
+   "basal": false,
+   "indeg": 18,
+   "outdeg": 4,
+   "x": 722.8,
+   "y": 573.3,
+   "r": 7.08,
+   "label": false
+  },
+  {
+   "id": 77,
+   "name": "Pompano",
+   "group": "",
+   "role": "apex",
+   "level": 3.973,
+   "basal": false,
+   "indeg": 33,
+   "outdeg": 2,
+   "x": 737.1,
+   "y": 463.8,
+   "r": 7.94,
+   "label": false
+  },
+  {
+   "id": 78,
+   "name": "Other Snapper",
+   "group": "",
+   "role": "apex",
+   "level": 4.088,
+   "basal": false,
+   "indeg": 21,
+   "outdeg": 12,
+   "x": 745.5,
+   "y": 683.2,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 79,
+   "name": "Gray Snapper",
+   "group": "",
+   "role": "apex",
+   "level": 4.143,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 3,
+   "x": 730.5,
+   "y": 714.6,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 80,
+   "name": "Mojarra",
+   "group": "",
+   "role": "predator",
+   "level": 3.539,
+   "basal": false,
+   "indeg": 22,
+   "outdeg": 31,
+   "x": 740.0,
+   "y": 213.3,
+   "r": 8.9,
+   "label": true
+  },
+  {
+   "id": 81,
+   "name": "Grunt",
+   "group": "",
+   "role": "predator",
+   "level": 3.549,
+   "basal": false,
+   "indeg": 25,
+   "outdeg": 13,
+   "x": 725.6,
+   "y": 224.5,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 82,
+   "name": "Porgy",
+   "group": "",
+   "role": "predator",
+   "level": 3.482,
+   "basal": false,
+   "indeg": 17,
+   "outdeg": 2,
+   "x": 736.9,
+   "y": 162.7,
+   "r": 6.85,
+   "label": false
+  },
+  {
+   "id": 83,
+   "name": "Pinfish",
+   "group": "",
+   "role": "predator",
+   "level": 3.185,
+   "basal": false,
+   "indeg": 26,
+   "outdeg": 22,
+   "x": 568.5,
+   "y": 413.5,
+   "r": 8.65,
+   "label": true
+  },
+  {
+   "id": 84,
+   "name": "Scianids",
+   "group": "",
+   "role": "predator",
+   "level": 3.823,
+   "basal": false,
+   "indeg": 34,
+   "outdeg": 12,
+   "x": 741.2,
+   "y": 341.0,
+   "r": 8.55,
+   "label": true
+  },
+  {
+   "id": 85,
+   "name": "Spotted Seatrout",
+   "group": "",
+   "role": "apex",
+   "level": 3.982,
+   "basal": false,
+   "indeg": 22,
+   "outdeg": 7,
+   "x": 724.1,
+   "y": 479.7,
+   "r": 7.57,
+   "label": false
+  },
+  {
+   "id": 86,
+   "name": "Red Drum",
+   "group": "",
+   "role": "apex",
+   "level": 4.025,
+   "basal": false,
+   "indeg": 24,
+   "outdeg": 3,
+   "x": 733.5,
+   "y": 543.9,
+   "r": 7.44,
+   "label": false
+  },
+  {
+   "id": 87,
+   "name": "Spadefish",
+   "group": "",
+   "role": "predator",
+   "level": 3.76,
+   "basal": false,
+   "indeg": 17,
+   "outdeg": 4,
+   "x": 734.5,
+   "y": 292.7,
+   "r": 7.01,
+   "label": false
+  },
+  {
+   "id": 88,
+   "name": "Parrotfish",
+   "group": "",
+   "role": "predator",
+   "level": 3.154,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 12,
+   "x": 566.8,
+   "y": 346.2,
+   "r": 7.3,
+   "label": false
+  },
+  {
+   "id": 89,
+   "name": "Mackerel",
+   "group": "",
+   "role": "apex",
+   "level": 4.51,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 1,
+   "x": 893.9,
+   "y": 588.3,
+   "r": 6.12,
+   "label": false
+  },
+  {
+   "id": 90,
+   "name": "Mullet",
+   "group": "Pelagic Fishes",
+   "role": "secondary",
+   "level": 2.808,
+   "basal": false,
+   "indeg": 13,
+   "outdeg": 11,
+   "x": 567.5,
+   "y": 78.8,
+   "r": 7.23,
+   "label": false
+  },
+  {
+   "id": 91,
+   "name": "Barracuda",
+   "group": "",
+   "role": "apex",
+   "level": 4.492,
+   "basal": false,
+   "indeg": 26,
+   "outdeg": 4,
+   "x": 917.5,
+   "y": 541.3,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 92,
+   "name": "Blennies",
+   "group": "Benthic Fishes",
+   "role": "predator",
+   "level": 3.388,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 27,
+   "x": 563.8,
+   "y": 749.1,
+   "r": 8.06,
+   "label": false
+  },
+  {
+   "id": 93,
+   "name": "Code Goby",
+   "group": "Benthic Fishes",
+   "role": "predator",
+   "level": 3.441,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 34,
+   "x": 736.5,
+   "y": 74.6,
+   "r": 8.44,
+   "label": true
+  },
+  {
+   "id": 94,
+   "name": "Clown Goby",
+   "group": "Benthic Fishes",
+   "role": "predator",
+   "level": 3.441,
+   "basal": false,
+   "indeg": 10,
+   "outdeg": 31,
+   "x": 738.0,
+   "y": 85.7,
+   "r": 8.28,
+   "label": false
+  },
+  {
+   "id": 95,
+   "name": "Flatfish",
+   "group": "Benthic Fishes",
+   "role": "predator",
+   "level": 3.741,
+   "basal": false,
+   "indeg": 26,
+   "outdeg": 16,
+   "x": 722.6,
+   "y": 276.3,
+   "r": 8.34,
+   "label": false
+  },
+  {
+   "id": 96,
+   "name": "Filefishes",
+   "group": "",
+   "role": "predator",
+   "level": 3.866,
+   "basal": false,
+   "indeg": 15,
+   "outdeg": 16,
+   "x": 745.4,
+   "y": 403.3,
+   "r": 7.7,
+   "label": false
+  },
+  {
+   "id": 97,
+   "name": "Puffer",
+   "group": "",
+   "role": "predator",
+   "level": 3.8,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 13,
+   "x": 724.0,
+   "y": 322.5,
+   "r": 7.82,
+   "label": false
+  },
+  {
+   "id": 98,
+   "name": "Other Pelagic Fishes",
+   "group": "Pelagic Fishes",
+   "role": "apex",
+   "level": 4.064,
+   "basal": false,
+   "indeg": 19,
+   "outdeg": 10,
+   "x": 734.5,
+   "y": 585.9,
+   "r": 7.57,
+   "label": false
+  },
+  {
+   "id": 99,
+   "name": "Other Demersal Fishes",
+   "group": "Demersal Fishes",
+   "role": "predator",
+   "level": 3.502,
+   "basal": false,
+   "indeg": 31,
+   "outdeg": 32,
+   "x": 747.5,
+   "y": 198.2,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 100,
+   "name": "Loon",
+   "group": "",
+   "role": "apex",
+   "level": 4.447,
+   "basal": false,
+   "indeg": 33,
+   "outdeg": 1,
+   "x": 897.6,
+   "y": 390.2,
+   "r": 7.88,
+   "label": false
+  },
+  {
+   "id": 101,
+   "name": "Greeb",
+   "group": "",
+   "role": "apex",
+   "level": 4.299,
+   "basal": false,
+   "indeg": 36,
+   "outdeg": 1,
+   "x": 913.8,
+   "y": 192.5,
+   "r": 8.06,
+   "label": false
+  },
+  {
+   "id": 102,
+   "name": "Pelican",
+   "group": "",
+   "role": "apex",
+   "level": 4.477,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 900.2,
+   "y": 494.1,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 103,
+   "name": "Comorant",
+   "group": "",
+   "role": "apex",
+   "level": 4.451,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 908.3,
+   "y": 441.1,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 104,
+   "name": "Big Herons & Egrets",
+   "group": "",
+   "role": "apex",
+   "level": 4.312,
+   "basal": false,
+   "indeg": 33,
+   "outdeg": 3,
+   "x": 910.5,
+   "y": 243.6,
+   "r": 8.0,
+   "label": false
+  },
+  {
+   "id": 105,
+   "name": "Small Herons & Egrets",
+   "group": "",
+   "role": "apex",
+   "level": 4.067,
+   "basal": false,
+   "indeg": 27,
+   "outdeg": 3,
+   "x": 728.7,
+   "y": 631.1,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 106,
+   "name": "Ibis",
+   "group": "",
+   "role": "apex",
+   "level": 3.987,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 747.8,
+   "y": 497.3,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 107,
+   "name": "Roseate Spoonbill",
+   "group": "",
+   "role": "apex",
+   "level": 4.088,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 733.5,
+   "y": 700.7,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 108,
+   "name": "Herbivorous Ducks",
+   "group": "",
+   "role": "predator",
+   "level": 3.483,
+   "basal": false,
+   "indeg": 20,
+   "outdeg": 2,
+   "x": 731.4,
+   "y": 184.5,
+   "r": 7.08,
+   "label": false
+  },
+  {
+   "id": 109,
+   "name": "Omnivorous Ducks",
+   "group": "",
+   "role": "predator",
+   "level": 3.57,
+   "basal": false,
+   "indeg": 22,
+   "outdeg": 2,
+   "x": 722.5,
+   "y": 247.2,
+   "r": 7.23,
+   "label": false
+  },
+  {
+   "id": 110,
+   "name": "Predatory Ducks",
+   "group": "",
+   "role": "apex",
+   "level": 4.337,
+   "basal": false,
+   "indeg": 37,
+   "outdeg": 1,
+   "x": 899.2,
+   "y": 287.6,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 111,
+   "name": "Raptors",
+   "group": "",
+   "role": "apex",
+   "level": 4.877,
+   "basal": false,
+   "indeg": 37,
+   "outdeg": 1,
+   "x": 900.0,
+   "y": 745.2,
+   "r": 8.12,
+   "label": false
+  },
+  {
+   "id": 112,
+   "name": "Gruiformes",
+   "group": "",
+   "role": "apex",
+   "level": 4.066,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 740.2,
+   "y": 603.7,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 113,
+   "name": "Small Shorebirds",
+   "group": "",
+   "role": "apex",
+   "level": 4.072,
+   "basal": false,
+   "indeg": 29,
+   "outdeg": 2,
+   "x": 727.3,
+   "y": 663.7,
+   "r": 7.7,
+   "label": false
+  },
+  {
+   "id": 114,
+   "name": "Gulls & Terns",
+   "group": "",
+   "role": "apex",
+   "level": 4.066,
+   "basal": false,
+   "indeg": 28,
+   "outdeg": 2,
+   "x": 738.0,
+   "y": 622.7,
+   "r": 7.63,
+   "label": false
+  },
+  {
+   "id": 115,
+   "name": "Kingfisher",
+   "group": "",
+   "role": "apex",
+   "level": 4.155,
+   "basal": false,
+   "indeg": 19,
+   "outdeg": 1,
+   "x": 727.2,
+   "y": 728.3,
+   "r": 6.93,
+   "label": false
+  },
+  {
+   "id": 116,
+   "name": "Crocodiles",
+   "group": "",
+   "role": "apex",
+   "level": 4.611,
+   "basal": false,
+   "indeg": 39,
+   "outdeg": 1,
+   "x": 910.4,
+   "y": 693.1,
+   "r": 8.23,
+   "label": false
+  },
+  {
+   "id": 117,
+   "name": "Loggerhead Turtle",
+   "group": "",
+   "role": "apex",
+   "level": 3.931,
+   "basal": false,
+   "indeg": 21,
+   "outdeg": 2,
+   "x": 744.5,
+   "y": 432.2,
+   "r": 7.16,
+   "label": false
+  },
+  {
+   "id": 118,
+   "name": "Green Turtle",
+   "group": "",
+   "role": "primary",
+   "level": 2.0,
+   "basal": false,
+   "indeg": 2,
+   "outdeg": 2,
+   "x": 242.0,
+   "y": 726.6,
+   "r": 5.2,
+   "label": false
+  },
+  {
+   "id": 119,
+   "name": "Hawksbill Turtle",
+   "group": "",
+   "role": "predator",
+   "level": 3.782,
+   "basal": false,
+   "indeg": 15,
+   "outdeg": 1,
+   "x": 730.3,
+   "y": 310.5,
+   "r": 6.6,
+   "label": false
+  },
+  {
+   "id": 120,
+   "name": "Dolphin",
+   "group": "",
+   "role": "apex",
+   "level": 4.518,
+   "basal": false,
+   "indeg": 34,
+   "outdeg": 1,
+   "x": 914.7,
+   "y": 638.6,
+   "r": 7.94,
+   "label": false
+  },
+  {
+   "id": 121,
+   "name": "Manatee",
+   "group": "",
+   "role": "predator",
+   "level": 3.218,
+   "basal": false,
+   "indeg": 19,
+   "outdeg": 1,
+   "x": 567.1,
+   "y": 486.6,
+   "r": 6.93,
+   "label": false
+  },
+  {
+   "id": 122,
+   "name": "Water POC",
+   "group": "Detritus",
+   "role": "detritus",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 84,
+   "outdeg": 12,
+   "x": 93.8,
+   "y": 85.2,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 123,
+   "name": "Benthic POC",
+   "group": "Detritus",
+   "role": "detritus",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 44,
+   "outdeg": 19,
+   "x": 106.0,
+   "y": 125.8,
+   "r": 9.3,
+   "label": true
+  },
+  {
+   "id": 124,
+   "name": "DOC",
+   "group": "",
+   "role": "detritus",
+   "level": 1.0,
+   "basal": true,
+   "indeg": 12,
+   "outdeg": 1,
+   "x": 86.1,
+   "y": 494.9,
+   "r": 6.32,
+   "label": false
+  }
+ ],
+ "edges": [
+  [
+   124,
+   14,
+   1.0,
+   0.82
+  ],
+  [
+   0,
+   15,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   15,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   15,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   15,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   15,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   16,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   16,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   16,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   16,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   17,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   17,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   17,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   17,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   17,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   18,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   18,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   18,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   18,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   18,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   19,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   19,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   19,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   19,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   19,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   20,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   20,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   20,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   20,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   20,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   20,
+   1.0,
+   0.9
+  ],
+  [
+   5,
+   21,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   21,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   21,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   21,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   21,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   21,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   21,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   22,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   22,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   22,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   22,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   22,
+   1.0,
+   0.9
+  ],
+  [
+   7,
+   23,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   23,
+   1.0,
+   0.9
+  ],
+  [
+   7,
+   24,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   24,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   24,
+   1.0,
+   0.9
+  ],
+  [
+   7,
+   25,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   25,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   25,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   25,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   26,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   26,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   26,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   26,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   26,
+   1.0,
+   0.9
+  ],
+  [
+   3,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   22,
+   27,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   28,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   28,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   92,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   28,
+   1.0,
+   0.95
+  ],
+  [
+   0,
+   29,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   29,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   29,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   29,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   26,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   28,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   29,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   29,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   30,
+   1.0,
+   0.82
+  ],
+  [
+   14,
+   30,
+   1.0,
+   0.95
+  ],
+  [
+   15,
+   30,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   30,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   30,
+   1.0,
+   0.9
+  ],
+  [
+   1,
+   31,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   31,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   31,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   31,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   31,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   31,
+   1.0,
+   0.9
+  ],
+  [
+   13,
+   32,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   33,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   33,
+   1.0,
+   0.95
+  ],
+  [
+   60,
+   33,
+   1.0,
+   0.95
+  ],
+  [
+   71,
+   33,
+   1.0,
+   0.95
+  ],
+  [
+   95,
+   33,
+   1.0,
+   0.95
+  ],
+  [
+   1,
+   34,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   34,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   34,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   34,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   34,
+   1.0,
+   0.9
+  ],
+  [
+   7,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   29,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   35,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   35,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   36,
+   1.0,
+   0.82
+  ],
+  [
+   15,
+   36,
+   1.0,
+   0.95
+  ],
+  [
+   16,
+   36,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   36,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   36,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   36,
+   1.0,
+   0.95
+  ],
+  [
+   122,
+   36,
+   1.0,
+   0.9
+  ],
+  [
+   1,
+   37,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   37,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   37,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   37,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   37,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   37,
+   1.0,
+   0.9
+  ],
+  [
+   1,
+   38,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   38,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   38,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   38,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   38,
+   1.0,
+   0.9
+  ],
+  [
+   1,
+   39,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   39,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   39,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   39,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   39,
+   1.0,
+   0.9
+  ],
+  [
+   7,
+   40,
+   1.0,
+   0.95
+  ],
+  [
+   8,
+   40,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   40,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   40,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   40,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   40,
+   1.0,
+   0.9
+  ],
+  [
+   8,
+   41,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   41,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   41,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   41,
+   1.0,
+   0.95
+  ],
+  [
+   7,
+   42,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   42,
+   1.0,
+   0.95
+  ],
+  [
+   8,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   43,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   43,
+   1.0,
+   0.9
+  ],
+  [
+   1,
+   44,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   44,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   8,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   44,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   44,
+   1.0,
+   0.9
+  ],
+  [
+   13,
+   45,
+   1.0,
+   0.82
+  ],
+  [
+   25,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   46,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   47,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   47,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   47,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   47,
+   1.0,
+   0.9
+  ],
+  [
+   8,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   48,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   48,
+   1.0,
+   0.9
+  ],
+  [
+   30,
+   49,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   49,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   49,
+   1.0,
+   0.95
+  ],
+  [
+   47,
+   49,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   49,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   49,
+   1.0,
+   0.9
+  ],
+  [
+   30,
+   50,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   50,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   50,
+   1.0,
+   0.95
+  ],
+  [
+   47,
+   50,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   50,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   50,
+   1.0,
+   0.9
+  ],
+  [
+   30,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   51,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   51,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   52,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   53,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   51,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   82,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   54,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   55,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   26,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   32,
+   56,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   56,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   56,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   32,
+   57,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   57,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   57,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   58,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   58,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   59,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   49,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   50,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   58,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   61,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   62,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   92,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   93,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   95,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   99,
+   59,
+   1.0,
+   0.95
+  ],
+  [
+   29,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   32,
+   60,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   46,
+   60,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   49,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   50,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   51,
+   60,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   63,
+   60,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   60,
+   1.0,
+   0.9
+  ],
+  [
+   34,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   47,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   49,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   50,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   58,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   59,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   68,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   83,
+   61,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   96,
+   61,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   61,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   62,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   49,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   50,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   61,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   92,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   93,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   62,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   63,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   49,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   50,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   61,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   92,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   93,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   63,
+   1.0,
+   0.95
+  ],
+  [
+   8,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   64,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   56,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   57,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   58,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   64,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   66,
+   65,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   68,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   71,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   98,
+   65,
+   1.0,
+   0.95
+  ],
+  [
+   0,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   21,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   22,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   66,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   32,
+   67,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   67,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   67,
+   1.0,
+   0.95
+  ],
+  [
+   0,
+   68,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   68,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   68,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   68,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   68,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   68,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   69,
+   1.0,
+   0.82
+  ],
+  [
+   0,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   70,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   71,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   71,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   22,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   72,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   22,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   73,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   22,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   74,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   51,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   75,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   76,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   77,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   78,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   79,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   80,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   25,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   81,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   82,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   9,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   10,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   83,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   25,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   84,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   18,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   19,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   20,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   85,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   86,
+   1.0,
+   0.82
+  ],
+  [
+   27,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   45,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   51,
+   87,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   25,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   27,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   88,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   89,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   90,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   90,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   23,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   24,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   90,
+   1.0,
+   0.95
+  ],
+  [
+   123,
+   90,
+   1.0,
+   0.9
+  ],
+  [
+   54,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   55,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   57,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   91,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   92,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   92,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   93,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   94,
+   1.0,
+   0.95
+  ],
+  [
+   17,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   21,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   22,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   45,
+   95,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   62,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   63,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   92,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   93,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   94,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   99,
+   95,
+   1.0,
+   0.95
+  ],
+  [
+   26,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   27,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   96,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   38,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   51,
+   97,
+   1.0,
+   0.82
+  ],
+  [
+   17,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   18,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   19,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   20,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   56,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   57,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   58,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   64,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   65,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   68,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   71,
+   98,
+   1.0,
+   0.95
+  ],
+  [
+   83,
+   98,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   98,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   98,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   98,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   8,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   9,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   10,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   12,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   13,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   25,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   26,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   29,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   30,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   31,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   32,
+   99,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   34,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   35,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   36,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   37,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   38,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   39,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   40,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   41,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   43,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   44,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   48,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   62,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   63,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   67,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   80,
+   99,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   95,
+   99,
+   1.0,
+   0.95
+  ],
+  [
+   42,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   100,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   101,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   102,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   103,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   104,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   66,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   105,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   106,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   107,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   9,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   10,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   108,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   9,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   10,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   109,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   110,
+   1.0,
+   0.82
+  ],
+  [
+   53,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   54,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   76,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   79,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   86,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   87,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   91,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   102,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   103,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   104,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   105,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   106,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   107,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   108,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   109,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   112,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   113,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   114,
+   111,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   112,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   49,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   113,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   114,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   94,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   115,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   54,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   59,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   63,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   64,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   69,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   76,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   77,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   79,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   86,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   87,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   91,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   104,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   105,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   117,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   118,
+   116,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   32,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   117,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   118,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   118,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   46,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   50,
+   119,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   58,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   60,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   62,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   65,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   68,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   69,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   72,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   76,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   87,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   91,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   93,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   95,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   96,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   99,
+   120,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   9,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   10,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   26,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   29,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   30,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   31,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   34,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   35,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   36,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   37,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   39,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   40,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   41,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   42,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   43,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   44,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   48,
+   121,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   9,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   10,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   12,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   13,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   14,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   15,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   16,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   17,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   18,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   19,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   20,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   21,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   22,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   26,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   42,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   45,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   52,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   53,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   54,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   55,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   56,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   57,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   58,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   59,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   60,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   64,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   65,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   66,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   67,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   68,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   69,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   70,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   71,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   72,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   73,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   74,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   75,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   76,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   77,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   78,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   79,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   80,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   81,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   82,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   83,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   84,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   85,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   86,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   87,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   88,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   89,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   91,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   92,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   93,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   94,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   95,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   96,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   97,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   98,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   99,
+   122,
+   1.0,
+   0.9
+  ],
+  [
+   100,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   101,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   102,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   103,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   104,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   105,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   106,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   107,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   108,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   109,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   110,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   111,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   112,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   113,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   114,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   115,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   116,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   117,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   118,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   119,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   120,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   121,
+   122,
+   1.0,
+   0.82
+  ],
+  [
+   7,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   8,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   9,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   10,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   11,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   13,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   23,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   24,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   25,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   27,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   28,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   29,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   30,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   31,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   32,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   33,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   34,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   35,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   36,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   37,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   38,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   39,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   40,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   41,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   43,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   44,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   46,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   47,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   48,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   49,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   50,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   51,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   53,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   61,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   62,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   63,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   80,
+   123,
+   1.0,
+   0.82
+  ],
+  [
+   90,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   93,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   94,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   95,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   99,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   122,
+   123,
+   1.0,
+   0.9
+  ],
+  [
+   0,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   1,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   2,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   3,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   4,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   5,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   6,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   8,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   9,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   10,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   12,
+   124,
+   1.0,
+   0.82
+  ],
+  [
+   13,
+   124,
+   1.0,
+   0.82
+  ]
+ ]
+}

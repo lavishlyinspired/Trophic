@@ -1,0 +1,126 @@
+id,name,group,role,level,basal,indeg,outdeg
+0,2um Spherical Phytoplankt,,producer,1.0,1,0,15
+1,Synedococcus,,producer,1.0,1,0,23
+2,Oscillatoria,,producer,1.0,1,0,10
+3,Small Diatoms (<20um),,producer,1.0,1,0,12
+4,Big Diatoms (>20um),,producer,1.0,1,0,14
+5,Dinoflagellates,,producer,1.0,1,0,13
+6,Other Phytoplankton,,producer,1.0,1,0,13
+7,Benthic Phytoplankton,Demersal Producer,producer,1.0,1,0,17
+8,Thalassia,Seagrass Producer,producer,1.0,1,0,15
+9,Halodule,Seagrass Producer,producer,1.0,1,0,14
+10,Syringodium,Seagrass Producer,producer,1.0,1,0,14
+11,Roots,,producer,1.0,1,0,1
+12,Drift Algae,Algae Producer,producer,1.0,1,0,8
+13,Epiphytes,Algae Producer,producer,1.0,1,0,23
+14,Free Bacteria,Microbial Microfauna,primary,2.0,0,1,10
+15,Water Flagellates,Microbial Microfauna,primary,2.2,0,5,10
+16,Water Cilitaes,Microbial Microfauna,primary,2.244,0,9,8
+17,Acartia Tonsa,Zooplankton Microfauna,primary,2.313,0,11,27
+18,Oithona nana,Zooplankton Microfauna,primary,2.313,0,11,27
+19,Paracalanus,Zooplankton Microfauna,primary,2.313,0,11,27
+20,Other Copepoda,Zooplankton Microfauna,primary,2.367,0,6,27
+21,Meroplankton,Zooplankton Microfauna,secondary,2.946,0,7,12
+22,Other Zooplankton,Zooplankton Microfauna,primary,2.313,0,11,19
+23,Benthic Flagellates,Sediment Organism Microfauna,primary,2.0,0,2,11
+24,Benthic Ciliates,Sediment Organism Microfauna,primary,2.333,0,3,10
+25,Meiofauna,Sediment Organism Microfauna,secondary,2.583,0,4,16
+26,Sponges,Macroinvertebrates,primary,2.344,0,10,12
+27,Coral,,secondary,2.946,0,7,4
+28,Other Cnidaridae,Macroinvertebrates,predator,3.581,0,17,8
+29,Echinoderma,Macroinvertebrates,secondary,2.955,0,21,12
+30,Bivalves,Macroinvertebrates,primary,2.344,0,10,44
+31,Detritivorous Gastropods,Macroinvertebrates,secondary,2.653,0,6,38
+32,Epiphytic Gastropods,,primary,2.0,0,1,24
+33,Predatory Gastropods,Macroinvertebrates,apex,4.195,0,5,23
+34,Detritivorous Polychaetes,Macroinvertebrates,secondary,2.467,0,5,35
+35,Predatory Polychaetes,Macroinvertebrates,predator,3.198,0,14,35
+36,Suspension Feeding Polych,Macroinvertebrates,secondary,2.508,0,12,36
+37,Macrobenthos,Macroinvertebrates,secondary,2.653,0,6,31
+38,Benthic Crustaceans,Macroinvertebrates,secondary,2.467,0,5,34
+39,Detritivorous Amphipods,Macroinvertebrates,secondary,2.467,0,5,37
+40,Herbivorous Amphipods,Macroinvertebrates,primary,2.0,0,6,36
+41,Isopods,Macroinvertebrates,primary,2.0,0,4,30
+42,Herbivorous Shrimp,Macroinvertebrates,primary,2.0,0,2,61
+43,Predatory Shrimp,Macroinvertebrates,secondary,2.97,0,14,61
+44,Pink Shrimp,Macroinvertebrates,secondary,2.708,0,16,55
+45,Thor Floridanus,,primary,2.0,0,1,27
+46,Lobster,,predator,3.472,0,8,21
+47,Detritivorous Crabs,Macroinvertebrates,primary,2.396,0,4,31
+48,Omnivorous Crabs,Macroinvertebrates,secondary,2.871,0,12,46
+49,Predatory Crabs,Macroinvertebrates,predator,3.264,0,6,16
+50,Callinectus sapidus,Macroinvertebrates,predator,3.264,0,6,30
+51,Stone Crab,,predator,3.857,0,7,7
+52,Sharks,,apex,4.284,0,28,1
+53,Rays,,predator,3.839,0,16,3
+54,Tarpon,,apex,4.421,0,29,4
+55,Bonefish,,apex,3.938,0,24,2
+56,Sardines,Pelagic Fishes,predator,3.468,0,20,28
+57,Anchovy,Pelagic Fishes,predator,3.48,0,20,13
+58,Bay Anchovy,Pelagic Fishes,predator,3.362,0,13,32
+59,Lizardfish,Benthic Fishes,apex,4.169,0,17,10
+60,Catfish,Benthic Fishes,predator,3.876,0,22,9
+61,Eels,Demersal Fishes,apex,4.034,0,21,16
+62,Toadfish,Benthic Fishes,apex,4.019,0,13,22
+63,Brotalus,Demersal Fishes,apex,4.019,0,13,10
+64,Halfbeaks,Pelagic Fishes,secondary,2.856,0,10,13
+65,Needlefish,Pelagic Fishes,apex,4.067,0,12,14
+66,Other Killifish,,predator,3.106,0,20,11
+67,Goldspotted killifish,Demersal Fishes,predator,3.467,0,22,38
+68,Rainwater killifish,Demersal Fishes,predator,3.169,0,23,33
+69,Snook,,predator,3.845,0,19,3
+70,Sailfin Molly,,primary,2.0,0,9,12
+71,Silverside,Pelagic Fishes,predator,3.362,0,13,24
+72,Other Horsefish,,predator,3.325,0,13,20
+73,Gulf Pipefish,,predator,3.349,0,14,21
+74,Dwarf Seahorse,,predator,3.325,0,13,17
+75,Grouper,,apex,4.277,0,30,1
+76,Jacks,,apex,4.056,0,18,4
+77,Pompano,,apex,3.973,0,33,2
+78,Other Snapper,,apex,4.088,0,21,12
+79,Gray Snapper,,apex,4.143,0,20,3
+80,Mojarra,,predator,3.539,0,22,31
+81,Grunt,,predator,3.549,0,25,13
+82,Porgy,,predator,3.482,0,17,2
+83,Pinfish,,predator,3.185,0,26,22
+84,Scianids,,predator,3.823,0,34,12
+85,Spotted Seatrout,,apex,3.982,0,22,7
+86,Red Drum,,apex,4.025,0,24,3
+87,Spadefish,,predator,3.76,0,17,4
+88,Parrotfish,,predator,3.154,0,13,12
+89,Mackerel,,apex,4.51,0,10,1
+90,Mullet,Pelagic Fishes,secondary,2.808,0,13,11
+91,Barracuda,,apex,4.492,0,26,4
+92,Blennies,Benthic Fishes,predator,3.388,0,10,27
+93,Code Goby,Benthic Fishes,predator,3.441,0,10,34
+94,Clown Goby,Benthic Fishes,predator,3.441,0,10,31
+95,Flatfish,Benthic Fishes,predator,3.741,0,26,16
+96,Filefishes,,predator,3.866,0,15,16
+97,Puffer,,predator,3.8,0,20,13
+98,Other Pelagic Fishes,Pelagic Fishes,apex,4.064,0,19,10
+99,Other Demersal Fishes,Demersal Fishes,predator,3.502,0,31,32
+100,Loon,,apex,4.447,0,33,1
+101,Greeb,,apex,4.299,0,36,1
+102,Pelican,,apex,4.477,0,28,2
+103,Comorant,,apex,4.451,0,28,2
+104,Big Herons & Egrets,,apex,4.312,0,33,3
+105,Small Herons & Egrets,,apex,4.067,0,27,3
+106,Ibis,,apex,3.987,0,28,2
+107,Roseate Spoonbill,,apex,4.088,0,28,2
+108,Herbivorous Ducks,,predator,3.483,0,20,2
+109,Omnivorous Ducks,,predator,3.57,0,22,2
+110,Predatory Ducks,,apex,4.337,0,37,1
+111,Raptors,,apex,4.877,0,37,1
+112,Gruiformes,,apex,4.066,0,28,2
+113,Small Shorebirds,,apex,4.072,0,29,2
+114,Gulls & Terns,,apex,4.066,0,28,2
+115,Kingfisher,,apex,4.155,0,19,1
+116,Crocodiles,,apex,4.611,0,39,1
+117,Loggerhead Turtle,,apex,3.931,0,21,2
+118,Green Turtle,,primary,2.0,0,2,2
+119,Hawksbill Turtle,,predator,3.782,0,15,1
+120,Dolphin,,apex,4.518,0,34,1
+121,Manatee,,predator,3.218,0,19,1
+122,Water POC,Detritus,detritus,1.0,1,84,12
+123,Benthic POC,Detritus,detritus,1.0,1,44,19
+124,DOC,,detritus,1.0,1,12,1

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Trophic — Keystone Explorer</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path d="M7 22 L15 7 L23 22" fill="none" stroke="rgba(255,255,255,.28)" stroke-width="1.3"/>
+        <circle cx="15" cy="7" r="3.1" fill="#5eead4"/>
+        <circle cx="7" cy="22" r="3.1" fill="#34d399"/>
+        <circle cx="23" cy="22" r="3.1" fill="#fbbf24"/>
+      </svg>
+      <div><h1>Trophic</h1><p>keystone explorer</p></div>
+    </div>
+
+    <div class="dataset"><span class="dot"></span><b>Florida Bay</b><span>· 125 species</span></div>
+
+    <div class="controls">
+      <div class="seg" id="mode">
+        <button data-mode="obligate">Obligate-loss</button>
+        <button data-mode="energy" class="active">Energy-budget</button>
+      </div>
+      <label class="slider" id="sliderWrap">
+        tolerance <input type="range" min="40" max="90" value="70" id="threshold"><b id="thval">70%</b>
+      </label>
+      <button class="run" id="run">
+        <svg viewBox="0 0 12 12"><path d="M2 1.5 L10.5 6 L2 10.5 Z" fill="#04211b"/></svg>
+        Run cascade
+      </button>
+    </div>
+  </header>
+
+  <main class="workspace">
+
+    <aside class="panel">
+      <div class="panel-head"><h2>Species</h2><span class="count" id="taxaCount">—</span></div>
+      <div class="search-wrap">
+        <input class="search" id="search" placeholder="Search 125 species…" autocomplete="off" />
+      </div>
+      <div class="list" id="speciesList"></div>
+    </aside>
+
+    <section class="stage">
+      <div class="stage-head">
+        <div>
+          <span class="eyebrow">Simulation</span>
+          <h2 id="stageTitle">Loading web…</h2>
+          <p id="stageSub">—</p>
+        </div>
+        <div class="pills">
+          <span class="pill hot" id="pillMode">Energy-budget</span>
+          <span class="pill" id="pillStage">—</span>
+        </div>
+      </div>
+      <svg id="graph" viewBox="0 0 1000 820" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="legend">
+        <span><i style="background:var(--producer)"></i>Producer</span>
+        <span><i style="background:var(--detritus)"></i>Detritus</span>
+        <span><i style="background:var(--primary)"></i>Primary</span>
+        <span><i style="background:var(--secondary)"></i>Secondary</span>
+        <span><i style="background:var(--predator)"></i>Predator</span>
+        <span><i style="background:var(--apex)"></i>Apex</span>
+        <span style="opacity:.6">click a node to simulate</span>
+      </div>
+    </section>
+
+    <aside class="panel right">
+
+      <div class="card">
+        <div class="card-head">
+          <h3>Cascade</h3>
+          <span class="engine" id="engineBadge">via Relate · Cypher</span>
+        </div>
+        <div class="stat">
+          <div class="bignum" id="lostCount">—</div>
+          <div class="stat-label"><b>species lost</b><br><span id="stageCount">—</span></div>
+        </div>
+        <div class="stages" id="stages"></div>
+        <div class="divider"></div>
+        <div class="card-head" style="margin:0 0 4px"><h3 style="font-size:9px">Top keystones</h3><span class="count">by collapse</span></div>
+        <div class="list-mini" id="keystoneList"></div>
+        <button class="cypher-link" id="cypherLink">View the Cypher that just ran ›</button>
+        <div class="drawer" id="cypherDrawer" hidden><pre id="cypherPre"></pre></div>
+      </div>
+
+      <div class="card" id="protectCard">
+        <div class="card-head"><h3>Protect / Restore</h3><span class="count">inverse</span></div>
+        <div class="caption">Keep one doomed species alive → save more</div>
+        <div class="list-mini" id="protectList"></div>
+        <p class="summary" id="restoreSummary"></p>
+        <div class="chips" id="restoreChips"></div>
+      </div>
+
+      <div class="card" id="uncCard">
+        <div class="card-head">
+          <h3>Uncertainty</h3>
+          <button class="btn-ghost" id="uncertaintyBtn">Run 400 webs</button>
+        </div>
+        <div class="kv" id="uncDist"></div>
+        <div class="hist" id="uncHist"></div>
+        <p class="split-note" id="uncNote">Run a Monte Carlo over link confidence to see the range.</p>
+        <div class="list-mini" id="uncList"></div>
+      </div>
+
+    </aside>
+  </main>
+
+  <footer class="statusbar">
+    <span class="file">florida-bay.rl</span>
+    <span class="sep">·</span><span id="storeInfo">single file</span>
+    <span class="sep">·</span><span>read-only</span>
+    <span class="right">Cypher · MCP ready</span>
+  </footer>
+</div>
+
+<div id="tooltip">
+  <div class="tt-name"></div>
+  <div class="tt-meta"></div>
+</div>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
